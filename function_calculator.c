@@ -8,7 +8,7 @@ float divide(float a, float b);
 int main() 
 {
     char operation;
-    double num1, num2, result;
+    double num1, num2;
     
     printf("For addition, enter a\n");
     printf("For subtraction, enter b\n");
@@ -27,22 +27,18 @@ int main()
     switch (operation) 
     {
         case 'a':
-            result = add(num1, num2);
-            printf("%.2lf + %.2lf = %.2lf\n", num1, num2, result);
+            printf("%.2lf + %.2lf = %.2lf\n", num1, num2,  add(num1, num2));
             break;
         case 'b':
-            result = subtract(num1, num2);
-            printf("%.2lf - %.2lf = %.2lf\n", num1, num2, result);
+            printf("%.2lf - %.2lf = %.2lf\n", num1, num2,  sub(num1, num2));
             break;
         case 'c':
-            result = multiply(num1, num2);
-            printf("%.2lf * %.2lf = %.2lf\n", num1, num2, result);
+            printf("%.2lf * %.2lf = %.2lf\n", num1, num2,  mul(num1, num2));
             break;
         case 'd':
             if (num2 != 0.0) 
             {
-            result = divide(num1, num2);
-            printf("%.2lf / %.2lf = %.2lf\n", num1, num2, result);
+            printf("%.2lf / %.2lf = %.2lf\n", num1, num2,  div(num1, num2));
             } 
     
             else 
@@ -53,6 +49,26 @@ int main()
         default:
             printf("Error! Invalid operator.\n");
     }
+}
 
-    return 0;
+
+
+double add(double a, double b) 
+{
+    return a + b;
+}
+
+double sub(double a, double b)
+{
+    return a - b;
+}
+
+double mul(double a, double b) 
+{
+    return a * b;
+}
+
+double divide(double a, double b) 
+{
+    return a / b;
 }
