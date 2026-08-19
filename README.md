@@ -69,6 +69,28 @@ the size of input first, before accepting it, so nothing can overflow.
 
 ---
 
+## Where C is used
+
+C shows up in the lowest level parts of computers and security work:
+
+- **Operating systems** — Linux itself is written mostly in C. Since
+  Linux runs most servers and cloud systems in the world, understanding
+  C helps in understanding how the whole system actually works.
+- **Security tools** — Many tools that scan networks or check for weak
+  spots in a system are written in C, because it runs fast and close
+  to the hardware.
+- **Malware analysis** — A lot of real malware is written in C. People
+  who study malware for a living often need to read C code to
+  understand what a harmful program is actually doing.
+- **Embedded systems** — Small devices, like routers or IoT devices,
+  often run C code, because it is small and does not need much power
+  or memory to run.
+
+Mostly, C is used where speed and full control matter the most, even
+though it takes more care to write safely.
+
+---
+
 ## Status
 
 This was my starting point. I do not add much here anymore, but in the
